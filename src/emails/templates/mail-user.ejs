@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Đăng ký tài khoản thành công</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body style="margin:0; padding:0; background-color:#f5f5f5; font-family:Arial, Helvetica, sans-serif;">
+
+  <table width="100%" cellpadding="0" cellspacing="0" style="padding:20px 0;">
+    <tr>
+      <td align="center">
+
+        <table width="600" cellpadding="0" cellspacing="0" style="background-color:#ffffff; border-radius:6px; overflow:hidden;">
+
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#4f46e5; padding:20px; text-align:center;">
+              <h2 style="margin:0; color:#ffffff;">
+                Đăng ký tài khoản thành công
+              </h2>
+            </td>
+          </tr>
+
+          <!-- Content -->
+          <tr>
+            <td style="padding:30px; color:#333333; font-size:14px; line-height:1.6;">
+
+              <p style="margin-top:0;">
+                Xin chào <strong><%=payload.fullName%></strong>,
+              </p>
+
+              <p>
+                Cảm ơn bạn đã đăng ký tài khoản.  
+                Tài khoản của bạn đã được tạo thành công với các thông tin sau:
+              </p>
+
+              <table width="100%" cellpadding="0" cellspacing="0" style="margin:20px 0;">
+                <tr>
+                  <td style="padding:6px 0;">
+                    <strong>Email:</strong> <%=payload.email%>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:6px 0;">
+                    <strong>Số điện thoại:</strong> <%=payload.phone%>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:6px 0;">
+                    <strong>Địa chỉ:</strong> <%=payload.address%>
+                  </td>
+                </tr>
+              </table>
+
+              <p>
+                Nếu các thông tin trên chưa chính xác, vui lòng liên hệ với chúng tôi
+                để được hỗ trợ điều chỉnh.
+              </p>
+
+              <p style="margin-bottom:0;">
+                Trân trọng,<br />
+                <strong>Đội ngũ hỗ trợ</strong>
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#f0f0f0; padding:15px; text-align:center; font-size:12px; color:#777777;">
+              Đây là email tự động, vui lòng không trả lời email này.
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
